@@ -10,30 +10,58 @@
 
  <div style="background-color: #FFEDB3;" class="flex-col md:flex-row">
 
-     <nav class=" flex justify-between items-center pb-[2rem] p-[1.5rem 5%] bg-transparent-500 pt-[40px]">
+      <nav class="md:hidden">
+
+       <div class="flex ">
+
+         <div class="flex gap-[10px] w-[25%]">
+          <p class="text-[15px] bg-green-500 ml-[10px] p-[12px] rounded-full">C</p>
+          <img src="Assets/NigeriaFlag.svg" class="w-[40px] bg-white p-[10px] rounded-full">
+         </div>
+
+          <div class="flex ml-[50%] gap-[10px] w-[25%]">      
+          <img src="Assets/shopping.png" class="w-[40px] bg-green-500 p-[10px] rounded-full">
+            <img src="Assets/menu.png" class="w-[40px] bg-white p-[10px] rounded-full">
+          </div>
+            
+
+       </div>
+
+      </nav>
+
+
+
+     <nav class="flex items-center pb[2rem] p-[1.5rem_5%] bg-transparent pt-[40px] hidden md:block">
+
+       <div class="flex">
+
     <div class="flex gap-[20px]">
          <div class="flex">
-       <img src="star.svg" class="w-[25px] ml-[25px]">
+       <img src="Assets/star.svg" class="w-[25px]">
        <p class=" rounded-[8px] ml-[5px] mt-[3px] text-[23px]"><span class="font-bold">chow</span>pass</p>
          </div>
          <div class="flex bg-white w-[90px] justify-center rounded-[8px]">
-            <img src="NigeriaFlag.svg" class="w-[20px]">
+            <img src="Assets/NigeriaFlag.svg" class="w-[20px]">
       <p class="mt-[6px] text-center ml-[6px]">NG</p>
          </div>
     </div> 
-    <ul class="list-none flex gap-[30px] bg-white p-[14px] rounded-[10px]">
+
+    <ul class="list-none flex gap-[30px] p-[14px] rounded-[10px] ml-[15%] bg-white">
      <li><a href="company.html">company</a></li>
      <li><a href="vendors.html">vendors</a></li>
      <li><a href="riders.html">Riders</a></li>
     <li><a href="products.html">products</a></li>
     </ul>
      <div>
-        <button class="text-[20px] bg-white p-[10px] text-white-500 rounded-[8px] mr-[50px]">More</button>
-     </div>
+        <button class="text-[20px] bg-white p-[10px] text-white-500 rounded-[8px] ml-[160px]">More</button>
+      </div>
+
+ </div>
+
    </nav>
 
      <h1 class="text-center mt-[60px] text-[90px] font-bold">Delivering Happiness</h1>
-    <img src="bike-right.svg" class="w-[140px] mt-[90px] ml-[9%]">
+    <img src="Assets/bike-right.svg" class="w-[140px] mt-[90px] ml-[9%]">
  </div>
     <div class="flex-col md:flex-row border-[3px] rounded-[10px]">
 
@@ -41,7 +69,7 @@
 
       <div class=" p-[20px] border-r-[3px]">
          <p class="text-[20px] font-bold bg-green-500  p-[16px] text-white rounded-[8px] max-w-[100%]">Founders story</p>
-         <img src="founder.webp" class="w-[300px] mt-[50px]">
+         <img src="Assets/engineer.jpg" class="w-[300px] mt-[50px]">
          <p class="font-bold text-center mt-[30px] text-[17px]">Babafemi Aluko</p>
          <p class="text-green-500 mt-[6px] text-center text-[17px]">CEO/CO-FOUNDER</p>
       </div>
@@ -87,10 +115,10 @@
     <p class="text-center mt-[50px] font-bold border-t-[3px] ">BACKED BY</p>
 
    <div class="flex-col md: flex-row flex mt-[40px] gap-[30px] justify-center mb-[50px]">
-      <img src="novastar.jpg" class="w-[90px]">
-      <img src="aaic.jpg" class="w-[90px]">
-      <img src="yc.png" class="w-[90px]">
-      <img src="hoaq-img.png" class="w-[70px]">
+      <img src="Assets/novastar.jpg" class="w-[90px]">
+      <img src="Assets/aaic.jpg" class="w-[90px]">
+      <img src="Assets/yc.png" class="w-[90px]">
+      <img src="Assets/hoaq-img.png" class="w-[70px]">
    </div>
   
     </div>
@@ -100,11 +128,11 @@
     <p class="mt-[50px] text-purple-500">What keeps us grounded</p>
       </div>
 
-    <div class="flex-col md:flex-row flex mt-[60px] justify-center gap-[10px]">
-      <img src="discipline.webp" class="w-[250px]">
-      <img src="ownership.webp" class="w-[250px]">
-      <img src="hustle.webp" class="w-[250px]">
-      <img src="integrity.webp" class="w-[250px]">
+    <div class="flex-col md:flex-row flex mt-[60px] items-center gap-[10px] ml-[20px]">
+      <img src="Assets/discipline.webp" class="w-[250px]">
+      <img src="Assets/ownership.webp" class="w-[250px]">
+      <img src="Assets/ownership.webp" class="w-[250px]">
+      <img src="Assets/integrity.webp" class="w-[250px]">
     </div>
    
     <div class=" flex-col md:flex-row flex mt-[40px] pb-[40px] rounded-[10px]" style="background-color: #0C513F;">
@@ -157,41 +185,42 @@
   </div>
 
   <p class="mt-[40px] font-bold text-[60px] ml-[30px]">people</p>
-
+      
   <div class="flex flex-col md:flex-row">
 
-    <div>
-       <img src="engineer.jpg" class="w-[400px] rounded-[10px] ml-[20%] mt-[30px] border-[3px]">
+    <div class="flex-col md:flex-row">
+       <img src="Assets/engineer.jpg" class="w-[400px] rounded-[10px] ml-[20%] mt-[30px] border-[3px]">
     </div>
 
-      <div class="flex-col md:flex-row ml-[15%] mt-[20px]">
+      <div class="flex-col md:flex-row ml-[15%] mt-[20px] items-center">
 
-     <div class=" flex mt-[40px] ml-[15%]">
+     <div class="flex-col md:flex-row flex mt-[40px] ml-[15%]">
       <p class="text-[40px]">Femi</p>
       <p class="ml-[90%] text-[17px] mt-[20px]">ANYWORK</p>
     </div>
 
-      <div class=" flex mt-[40px] ml-[15%]">
+      <div class="flex-col md:flex-row flex mt-[40px] ml-[15%]">
       <p class="text-[40px]">olumide</p>
       <p class="ml-[60%] text-[17px] mt-[20px]">ENGINNERING</p>
     </div>
 
-     <div class=" flex mt-[40px] ml-[15%]">
+     <div class="flex-col md:flex-row flex mt-[40px] ml-[15%]">
       <p class="text-[40px]">Lanre</p>
       <p class="ml-[85%] text-[17px] mt-[17px]">OPERATIONS</p>
     </div>
 
-     <div class=" flex mt-[40px] ml-[15%]">
+     <div class="flex-col md:flex-row flex mt-[40px] ml-[15%]">
       <p class="text-[40px]">Temilola</p>
       <p class="ml-[70%] text-[17px] mt-[20px]">BUSINESS</p>
     </div>
 
-       <div class="flex mt-[40px] ml-[15%]">
+       <div class="flex-col md:flex-row flex mt-[40px] ml-[15%]">
       <p class="text-[40px]">Amaka</p>
       <p class="ml-[80%] text-[17px] mt-[20px]">GROWTH</p>
     </div>
 
       </div>
+            
   </div>
 
     <div style="background-color: black;" class="flex-col md:flex-row mt-[30px]">
@@ -237,8 +266,8 @@
            </div>
 
         <div class="flex mt-[80px]">
-        <img src="Promo-code.svg" class="w-[80px] mt-[40%]">
-        <img src="water.svg" class="w-[120px] ml-[40%] ">
+        <img src="Assets/Promo-code.svg" class="w-[80px] mt-[40%]">
+        <img src="Assets/plastic.svg" class="w-[120px] ml-[40%] ">
         </div>
 
         <div class="">       
@@ -250,7 +279,7 @@
      </div>
 
       <div class="">
-        <img src="hand.webp" class="w-[450px] ml-[10%] h-[900px]">
+        <img src="Assets/hand.webp" class="w-[450px] ml-[10%] h-[900px]">
       </div>
 
    </div>
@@ -262,13 +291,15 @@
 
     <input type="text" placeholder="yourname@email.com" class=" text-white w-[100%] mb-[40px] p-[60x] pt-[40px] pb-[40px] mt-[30px] border-t-[1px] border-b-[1px]">
 
-     <div class="text-white flex gap-[16%] ml-[23%]">
+        <div class="flex-col md:flex-row">
+
+     <div class="flex-col md:flex-row text-white flex gap-[16%] ml-[23%]">
         <p class="">COMPANY</p>
         <p>CUISINES NEAR YOU</p>
         <p>POPULAR</p>
        </div>      
           
-   <div class="flex gap-[40px] ml-[23%] pb-[40px]">
+   <div class="flex-col md:flex-row flex gap-[40px] ml-[23%] pb-[40px]">
        
  <div class="text-white mt-[40px] mr-[8%]">
 
@@ -329,6 +360,8 @@
      </div>
 
 </div> 
+
+</div>
 
 </div>
 

@@ -9,26 +9,52 @@
 <body>
    <div style="background-color: #FFEDB3;" class="flex-col md:flex-row">
     
-    <nav class=" flex justify-between items-center pb-[2rem] p-[1.5rem 5%] bg-transparent-500 pt-[40px]">
+     <nav class="md:hidden">
+
+       <div class="flex ">
+
+         <div class="flex gap-[10px] w-[25%]">
+          <p class="text-[15px] bg-green-500 ml-[10px] p-[12px] rounded-full">C</p>
+          <img src="Assets/NigeriaFlag.svg" class="w-[40px] bg-white p-[10px] rounded-full">
+         </div>
+
+          <div class="flex ml-[50%] gap-[10px] w-[25%]">      
+          <img src="Assets/shopping.png" class="w-[40px] bg-green-500 p-[10px] rounded-full">
+            <img src="Assets/menu.png" class="w-[40px] bg-white p-[10px] rounded-full">
+          </div>
+            
+
+       </div>
+
+      </nav>
+
+
+    <nav class=" flex justify-between items-center pb-[2rem] p-[1.5rem 5%] bg-transparent-500 pt-[40px] hidden md:block">
+
+        <div class="flex ml-[30px]">
+
     <div class="flex gap-[20px]">
          <div class="flex">
-       <img src="star.svg" class="w-[25px] ml-[25px]">
+       <img src="Assets/star.svg" class="w-[25px] ml-[25px]">
        <p class=" rounded-[8px] ml-[5px] mt-[3px] text-[23px]"><span class="font-bold">chow</span>pass</p>
          </div>
          <div class="flex bg-white w-[90px] justify-center rounded-[8px]">
-            <img src="NigeriaFlag.svg" class="w-[20px]">
+            <img src="Assets/NigeriaFlag.svg" class="w-[20px]">
       <p class="mt-[6px] text-center ml-[6px]">NG</p>
          </div>
     </div> 
-    <ul class="list-none flex gap-[30px] bg-white p-[14px] rounded-[10px]">
+    <ul class="list-none flex gap-[30px] bg-white p-[14px] rounded-[10px] ml-[15%]">
      <li><a href="company.html">company</a></li>
      <li><a href="vendors.html">vendors</a></li>
      <li><a href="riders.html">Riders</a></li>
     <li><a href="products.html">products</a></li>
     </ul>
      <div>
-        <button class="text-[20px] bg-white p-[10px] text-white-500 rounded-[8px] mr-[50px]">More</button>
+        <button class="text-[20px] bg-white p-[10px] text-white-500 rounded-[8px] mr-[50px] ml-[180px]">More</button>
      </div>
+
+   </div>
+
    </nav>
 
    <h1 class="ml-[60px] mt-[70px] font-bold text-[80px]">
@@ -41,11 +67,11 @@
        <button class="ml-[60px] mt-[30px] bg-black text-grey-500 text-white p-[17px] rounded-[7px]">start selling on chowdeck</button>
        <button class="m-[20px] text-[15px] bg-transparent border-[3px] p-[17px] rounded-[8px] mb-[70px]">Login</button>
 
-      <div class="flex-col md:flex-row flex gap-[10px] mt-[30%] justify-center">
-       <img src="faith.webp" class="w-[260px]">
-       <img src="switch.webp" class="w-[260px]">
-       <img src="keep.webp" class="w-[260px]">
-       <img src="manage.webp" class="w-[260px]">
+      <div class="flex-col md:flex-row flex gap-[10px] mt-[30%] items-center">
+       <img src="Assets/faith.webp" class="w-[260px]">
+       <img src="Assets/switch.webp" class="w-[260px]">
+       <img src="Assets/keep.webp" class="w-[260px]">
+       <img src="Assets/manage.webp" class="w-[260px]">
       </div>
 
   </div> 
@@ -68,7 +94,7 @@
          place larger orders compared to non-<br>
          subscribers.</p>
        </div>
-       <img src="envelop.svg" class="w-[400px] m-auto">
+       <img src="Assets/envelop.svg" class="w-[400px] m-auto">
           <center>
        <button class="bg-white text-[17px] p-[12px] rounded-[8px] mb-[70px]">Learn more about Chowpass</button>
           </center>
@@ -91,7 +117,7 @@
         <div>
           <a href="">SEE MORE</a>
         </div>
-        <img src="order.webp" class="w-[300px] mt-[40px]">
+        <img src="Assets/order.webp" class="w-[300px] mt-[40px]">
      </div>
 
       <div class=" bg-grey-500 mt-[90px] border-[3px] p-[10px] rounded-[8px]">
@@ -107,7 +133,7 @@
         <div>
           <a href="">SEE MORE</a>
         </div>
-        <img src="box.webp" class="w-[300px] mt-[40px]">
+        <img src="Assets/box.webp" class="w-[300px] mt-[40px]">
      </div>
 
      <div class=" bg-grey-500 mt-[90px] border-[3px] p-[10px] rounded-[8px]">
@@ -123,7 +149,7 @@
         <div>
           <a href="">SEE MORE</a>
         </div>
-        <img src="image.webp" class="w-[300px] mt-[40px]">
+        <img src="Assets/image.webp" class="w-[300px] mt-[40px]">
      </div>
 
 </div>
@@ -132,13 +158,13 @@
 
       <div class="flex-col md:flex-row flex mt-[70px] gap-[20px]">
     <p class="font-bold text-[50px] ml-[40px] mt-[10px]">Stories</p>
-    <img src="Pasta.svg" class="">
+    <img src="Assets/Pasta.svg" class="">
       </div>
 
 <div class="flex flex-col md:flex-row gap-[30px] justify-center mt-[40px]">
 
    <div class="border-[3px] p-[10px] rounded-[8px]">
-     <img src="post-banner.png" class="w-[300px] border-[3px]">
+     <img src="Assets/post-banner.png" class="w-[300px] border-[3px]">
     <div class="">
        <p class="text-center text-[15px] mt-[20px] font-bold">
         Chowdeck Announces Onazi As Brand<br>
@@ -154,7 +180,7 @@
   </div>
   
      <div class="border-[3px] rounded-[8px] p-[10px]">
-     <img src="biker.png" class="w-[300px] border-[3px]">
+     <img src="Assets/biker.png" class="w-[300px] border-[3px]">
     <div>
        <p class="text-center mt-[20px] font-bold">
         Chowdeck Announces Onazi As Brand<br>
@@ -170,7 +196,7 @@
    </div>
 
    <div class="border-[3px] rounded-[8px] p-[10px]">
-     <img src="post-banner.png" class="w-[300px] border-[3px]">
+     <img src="Assets/post-banner.png" class="w-[300px] border-[3px]">
     <div>
        <p class="text-center text-[15px] mt-[20px] font-bold">
         Chowdeck Announces Onazi As Brand<br>
@@ -189,9 +215,9 @@
 
   <div style="background-color: black;">
 
-  <div class="flex flex-col md:flex-row m-auto max-w-[90%] mt-[40px] pb-[40px] rounded-[10px] border-[3px]" style="background-color: white;">
+  <div class="flex flex-col md:flex-row m-auto max-w-[90%] mt-[40px] pb-[40px] rounded-[10px] border-[3px] gap-[15%]" style="background-color: white;">
 
-    <div class="ml-[10%]">
+    <div class="ml-[10%] flex-col md:flex-row items center">
        <p class="text-green-500 text-[70px] mt-[90px]">FAQS</p>
      <p class="mt-[30px] text-[19px]">what is chowdeck wallet?</p>
      <p class="mt-[30px] text-[19px]">what is service fee?</p>
@@ -201,7 +227,7 @@
      <p class="mt-[30px] text-[19px]">how do i update my profle?</p>
     </div>
 
-    <div class="ml-[20%]">
+    <div class=" flex-col md:flex-row items-center">
       <p class="text-[70px] text-green-500 mt-[90px]">ANS</p>
      <div style="background-color: gold;" class="pt-[20px] pl-[10px] pb-[50px] rounded-[10px]">
        <p class="text-[20px]">
@@ -223,7 +249,7 @@
 
   </div>
 
-       <div class="flex-col md:flex-row flex justify-center mt-[50px] pb-[40px]">
+       <div class="flex-col md:flex-row flex justify-center mt-[50px] pb-[40px] gap-[5%]">
 
      <div style="background-color: #0C513F;" class="p-[60px] pl-[50px] rounded-[8px]">
        <p class="text-white text-[40px] mt-[10px]">
@@ -236,8 +262,8 @@
            </div>
 
         <div class="flex mt-[80px]">
-        <img src="Promo-code.svg" class="w-[80px] mt-[40%]">
-        <img src="water.svg" class="w-[120px] ml-[40%] ">
+        <img src="Assets/Promo-code.svg" class="w-[80px] mt-[40%]">
+        <img src="Assets/plastic.svg" class="w-[120px] ml-[40%] ">
         </div>
 
         <div class="">       
@@ -249,7 +275,7 @@
      </div>
 
        <div class="">
-        <img src="hand.webp" class="w-[450px] ml-[10%] h-[900px]">
+        <img src="Assets/hand.webp" class="w-[400px] h-[900px]">
       </div>
 
    </div>
@@ -259,15 +285,17 @@
       <p class="text-white text-[16px] mt-[30px] text-grey">Subscribe to our news latter</p>
     </div>
     
-    <input type="text" placeholder="yourname@email.com" class=" text-white w-[100%] mb-[40px] p-[60x] pt-[40px] pb-[40px] mt-[30px] border-t-[1px] border-b-[1px]">
+     <input type="text" placeholder="yourname@email.com" class=" text-white w-[100%] mb-[40px] p-[60x] pt-[40px] pb-[40px] mt-[30px] border-t-[1px] border-b-[1px]">
 
-      <div class="text-white flex gap-[16%] ml-[23%]">
+        <div class="flex-col md:flex-row">
+
+      <div class="flex-col md:flex-row text-white flex gap-[16%] ml-[23%]">
         <p class="">COMPANY</p>
         <p>CUISINES NEAR YOU</p>
         <p>POPULAR</p>
        </div>      
           
-   <div class="flex gap-[40px] ml-[23%] pb-[40px]">
+   <div class="flex-col md:flex-row flex gap-[40px] ml-[23%] pb-[40px]">
        
  <div class="text-white mt-[40px] mr-[8%]">
 
@@ -316,15 +344,15 @@
 
      
    </div>     
-    <div class="flex text-white  ml-[44%] mt-[50px] text-[23px]">
+    <div class="flex-col md:flex-row flex text-white  ml-[44%] mt-[50px] text-[23px] gap-[30%]">
        <p>Twitter</p>
-       <p class="ml-[30%]">instagram</p>
+       <p class="">instagram</p>
      </div>
 
          
-   <div class="flex text-white  ml-[43%] mt-[50px] text-[23px] pb-[40px]">
+   <div class="flex-col md:flex-row flex text-white ml-[43%] mt-[50px] text-[23px] pb-[40px] gap-[27%]">
        <p>Facebook</p>
-       <p class="ml-[30%]">Linkedln</p>
+       <p class="">Linkedln</p>
      </div>
 
 
@@ -332,5 +360,6 @@
 
 </div>
 
+   </div>
 </body>
 </html>
